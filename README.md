@@ -3,7 +3,7 @@
 
 ![ZY Code Screenshot](./docs/assets/zycode-screenshot.png)
 
-ZY Code 是一个命令行 AI 自动化工具，针对 Qwen3-Coder / kimi-k2 模型进行了优化，提供了增强的解析器支持和工具支持。并提供了一个强大的高级软件研发助手工作流。
+ZY Code 是一个命令行 AI 自动化工具，针对 Qwen3-Coder 模型进行了优化，提供了增强的解析器支持和工具支持。并提供了一个强大的高级软件研发助手工作流。
 
 本项目由 [深圳展映科技](http://zyinfo.pro) 提供功能增强、改进。
 
@@ -66,7 +66,7 @@ zycode
 设置您的 Qwen API 密钥 (在 ZY Code 项目中，您也可以在 `.env` 文件中设置您的 API 密钥)。`.env` 文件应放置在您当前项目的根目录中。
 
 > ⚠️ **说明：** <br>
-> **如果您在中国大陆，请访问 https://platform.moonshot.cn/console/account 或 https://bailian.console.aliyun.com/ 或 https://modelscope.cn/docs/model-service/API-Inference/intro 申请您的 API 密钥** <br>
+> **如果您在中国大陆，请访问 https://bailian.console.aliyun.com/ 或 https://modelscope.cn/docs/model-service/API-Inference/intro 申请您的 API 密钥** <br>
 > **如果您不在中国大陆，请访问 https://modelstudio.console.alibabacloud.com/ 申请您的 API 密钥**
 
 如果您在中国大陆，ModelScope 每天提供 2000 次免费模型推理 API 调用 （编辑 运行 zycode.bat)：
