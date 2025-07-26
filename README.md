@@ -147,24 +147,6 @@ zycode
 > 创建 API 文档
 ```
 
-## 基准测试结果
-
-### Terminal-Bench
-
-| 工具 | 模型 | 准确率 |
-| --- | --- | --- |
-| ZYCode | Qwen3-Coder-480A35 | 37.5 |
-
-## 项目结构
-
-```
-zycode/
-├── packages/           # 核心包
-├── docs/              # 文档
-├── examples/          # 示例代码
-└── tests/            # 测试文件
-```
-
 ## 故障排除
 
 如果您遇到问题，请查看[故障排除指南](docs/troubleshooting.md)。
