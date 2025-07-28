@@ -1,15 +1,21 @@
-# /review
+# 代码审查
 
-**Description:** Provide a code review for the specified changes or files.
+对指定代码进行全面审查，聚焦最佳实践、潜在错误与优化建议。
 
-**Usage:** `/review <file_path>` or `/review <diff_content>`
+## 用法
 
-**Examples:**
-- `/review src/backend/golang/handlers/user_handler.go`
-- `/review <paste_diff_here>`
+/review [文件路径或匹配模式]
 
-**Considerations:**
-- Check for adherence to coding standards and best practices.
-- Identify potential bugs, performance issues, or security vulnerabilities.
-- Suggest improvements for readability, maintainability, and scalability.
-- Provide constructive feedback and actionable recommendations.
+## 模板
+
+请对以下代码进行全面审查，重点关注：
+
+1. **代码质量**：可读性、可维护性、最佳实践
+2. **潜在错误**：逻辑错误、边界情况、运行时问题
+3. **性能问题**：低效算法、内存泄漏、优化空间
+4. **安全性**：潜在漏洞、安全最佳实践
+5. **测试性**：测试可行性与覆盖率考虑
+
+{{input}}
+
+请提供具体、可操作的反馈，并附上示例代码。

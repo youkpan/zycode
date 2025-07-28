@@ -1,16 +1,20 @@
 # /deploy
 
-**Description:** Assist in deploying the application or a specific service.
+**描述:** 协助部署应用程序或特定服务。
 
-**Usage:** `/deploy <service_name>` or `/deploy all`
+**用法:** `/deploy <服务名称>` 或 `/deploy all`
 
-**Examples:**
+**示例:**
 - `/deploy user-service`
 - `/deploy auth-api`
 - `/deploy all`
 
-**Considerations:**
-- Outline deployment steps (e.g., containerization, CI/CD integration, environment configuration).
-- Provide instructions for specific environments (e.g., staging, production).
-- Highlight prerequisites and potential risks.
-- Suggest rollback procedures.
+**注意事项:**
+- 概述部署步骤（例如，容器化、CI/CD 集成、环境配置）。
+- 提供特定环境（例如，预发布、生产）的说明。
+- 强调先决条件和潜在风险。
+- 建议回滚程序。
+
+{{input}}
+
+请根据上述指令协助部署，并提供部署步骤和注意事项。
