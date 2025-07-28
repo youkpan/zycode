@@ -21,7 +21,7 @@ ZY Code 是一个命令行 AI 自动化工具，针对 Qwen3-Coder 模型进行�
 - **智能上下文**：自动生成的 `ZYCODE.md` 文件为所有 AI 交互提供丰富上下文
 - **增强安全与隐私**：安全存储凭据、文件隔离、完全关闭遥测
 
-> 如果您在中国大陆，ModelScope 提供 每天 2000 次免费 API 调用。
+> 如果您在国内，ModelScope 提供 每天 2000 次免费 API 调用。
 
 ## 主要功能
 
@@ -104,12 +104,12 @@ ZYCODE_AUTH_KEY="demo"
 ```
 
 > ⚠️ **说明：** <br>
-> **如果您在中国大陆，请访问 https://bailian.console.aliyun.com/ 或 https://modelscope.cn/docs/model-service/API-Inference/intro 申请您的 API 密钥** <br>
-> **如果您不在中国大陆，请访问 https://modelstudio.console.alibabacloud.com/ 申请您的 API 密钥**
+> **如果您在国内，请访问 https://bailian.console.aliyun.com/ 或 https://modelscope.cn/docs/model-service/API-Inference/intro 申请您的 API 密钥** <br>
+> **如果您不在国内，请访问 https://modelstudio.console.alibabacloud.com/ 申请您的 API 密钥**
 
 ### Qwen API 配置示例
 
-如果您在中国大陆，ModelScope 每天提供 2000 次免费模型推理 API 调用 （编辑 运行 zycode.bat)：
+如果您在国内，ModelScope 每天提供 2000 次免费模型推理 API 调用 （编辑 运行 zycode.bat)：
 
 ```bash
 export OPENAI_API_KEY="您的_API_密钥"
@@ -129,7 +129,7 @@ export ZYCODE_AUTH_KEY="demo"
 
 If you are not in mainland China, you can use Qwen3-Coder through the Alibaba Cloud modelstuido platform.
 
-如果您不在中国大陆，您可以通过阿里云 modelstuido 平台使用 Qwen3-Coder。
+如果您不在国内，您可以通过阿里云 modelstuido 平台使用 Qwen3-Coder。
 
 ```bash
 export OPENAI_API_KEY="您的_API_密钥"
