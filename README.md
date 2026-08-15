@@ -1,3 +1,5 @@
+
+
 # ZY Code
 
 ![ZY Code Screenshot](./docs/assets/zycode-screenshot.png)
@@ -109,7 +111,7 @@ ZYCODE_AUTH_KEY="demo"
 
 ### Qwen API 配置示例
 
-如果您在国内，ModelScope 每天提供 2000 次免费模型推理 API 调用 （编辑 运行 zycode.bat)：
+如果您在国内，ModelScope 每天提供 2000 次免费模型推理 API 调用 （编辑并运行 zycode.bat)：
 
 ```bash
 export OPENAI_API_KEY="您的_API_密钥"
